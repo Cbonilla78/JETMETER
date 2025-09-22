@@ -1,0 +1,13 @@
+===============================
+        CONCLUSIONES
+===============================
+
+Al ejecutar la pruebas en Jmeter, se puede observa en el REPORTE que genero
+la herramienta, donde podemos concluir que la ejecución de las todas las peticiones 
+fueron exitosas y no presentaron mensaje de errores, adicional se presnetaron respuestas
+con codigo 201 , lo que nos permite indicar que las solicitudes fueron procesadas sin errores
+por la API
+
+Cabe indicar que las pruebas concurrentes con hasta 20 hilos,sin presentar fallos,  los tiempos de 
+respuestas van de 295 ms y 764 ms, mientras que la latencia esta cerca del tiempo de respuesta  y es eficiente
+      
